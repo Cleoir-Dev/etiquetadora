@@ -1,0 +1,6 @@
+build/
+.DS_Store
+*.pdf
+*.png
+*.tspl
+*.log
